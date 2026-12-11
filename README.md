@@ -29,12 +29,32 @@ https://raw.githubusercontent.com/dicodingacademy/dicoding_dataset/main/students
 Dataset memiliki 4.424 baris dan 37 kolom. Status terdiri dari Graduate, Dropout, dan Enrolled. Status Enrolled belum memiliki label akhir sehingga tidak digunakan pada training atau evaluasi.
 
 ### Setup Environment
-```bash
-python -m venv venv
-# Windows:
-venv\Scripts\activate
-pip install -r requirements.txt
-```
+
+1. Clone this Repository
+   ```bash
+   git clone https://github.com/Annisa123791/Submission-Permasalahan-EduTech.git
+   ```
+
+2. Create Python Virtual Environment
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Windows: venv\Scripts\activate
+   ```
+
+3. Install "plotly"
+   ``` bash
+   pip install streamlit pandas numpy plotly
+    ```
+
+4. Install All the Requirements Inside "requirements.txt"
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Jalankan Streamlit
+   ```bash
+    streamlit run streamlit_edu_app.py
+    ```
 
 ## Data Preparation dan Modeling
 
@@ -72,6 +92,8 @@ Dashboard monitoring awal menyajikan:
 5. Rata-rata usia pendaftaran per status.
 6. Jumlah siswa berdasarkan kode program studi (Course).
 
+Link Dashboard Looker Studio: **https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58**
+
 Pada visualisasi distribusi status, terlihat 49,9% Graduate, 32,1% Dropout, dan 17,9% Enrolled. Temuan ini merupakan gambaran populasi, bukan probabilitas risiko individual.
 
 ### 2. Dashboard Prediktif Streamlit
@@ -92,14 +114,12 @@ Ambang risiko operasional awal:
 
 Ambang tersebut adalah aturan prioritas awal, bukan batas statistik yang telah dikalibrasi. Institusi perlu meninjau dan menyesuaikannya berdasarkan kapasitas pendampingan serta hasil evaluasi pada data historis.
 
-Jalankan aplikasi:
-```bash
-streamlit run streamlit_edu_app.py
-```
-
 ## Conclusion
 
 Proyek ini menghasilkan proses analisis data dan model klasifikasi biner untuk membantu identifikasi awal risiko Dropout. Logistic Regression dipilih berdasarkan mean F1-score kelas Dropout pada cross-validation dan memperoleh Accuracy 92,42% serta Recall Dropout 93,66% pada holdout test. Model diterapkan pada data Enrolled melalui dashboard Streamlit agar institusi dapat melihat probabilitas, menyaring tingkat risiko, dan menyusun prioritas pendampingan. Prediksi merupakan estimasi berdasarkan pola historis.
+
+> [!NOTE]
+> Video singkat penjelasan business dashboard dan kesimpulannya dapat dilihat pada tautan [YouTube](https://youtu.be/punB-gVPaWg).
 
 ## Rekomendasi Action Items
 
