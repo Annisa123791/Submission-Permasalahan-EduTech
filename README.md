@@ -128,7 +128,7 @@ Dashboard menyajikan enam visualisasi utama:
 5. Rata-Rata Usia Mendaftar Per Status.
 6. Jumlah Siswa Per Program Studi.
 
-Link Dashboard Looker Studio: **[https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58]**
+Link Dashboard Looker Studio: **https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58**
 
 ### 2. Dashboard Streamlit
 
@@ -137,17 +137,17 @@ Dashboard Streamlit menampilkan KPI jumlah siswa, distribusi status, visualisasi
 Jalankan :
 
 ```bash
-streamlit run streamlit_app.py
+streamlit run streamlit_edu_app.py
 ```
 
-Dashboard Streamlit: **[Tambahkan URL Streamlit Community Cloud setelah deployment berhasil]**
+Dashboard Streamlit: **https://dashboard-problem-edutech.streamlit.app/**
 
 ## Conclusion
 
 Proyek ini menghasilkan analisis dan dashboard untuk membantu Jaya Jaya Institut memahami kondisi siswa serta prototype Machine Learning untuk mengidentifikasi potensi Dropout dan Graduate. Dashboard monitoring tetap menampilkan ketiga status siswa berdasarkan dataset sumber. Sementara itu, pemodelan binary hanya menggunakan siswa berstatus Dropout dan Graduate. Siswa Enrolled dipisahkan karena belum memiliki label akhir dan dapat digunakan sebagai kandidat prediksi pada prototype. Hasil prediksi perlu diperlakukan sebagai sinyal awal yang harus diverifikasi oleh pihak institusi melalui pendampingan akademik dan evaluasi kondisi siswa.
 
 > [!NOTE]
-> Video singkat penjelasan business dashboard dan kesimpulannya dapat dilihat pada tautan [YouTube]().
+> Video singkat penjelasan business dashboard dan kesimpulannya dapat dilihat pada tautan [YouTube](https://youtu.be/MozELk8kxdE).
 
 ### Rekomendasi Action Items
 
