@@ -31,11 +31,9 @@ dropout serta menentukan langkah pencegahan yang lebih tepat. Dalam proyek ini d
 
 ### Persiapan
 
-**Sumber data**
-
-Dataset yang digunakan berasal dari Dicoding Academy:
-
-https://raw.githubusercontent.com/dicodingacademy/dicoding_dataset/main/students_performance/data.csv
+**Sumber data** :
+- [Students' Performance data](https://github.com/dicodingacademy/dicoding_dataset/tree/main/students_performance 'Dicoding GitHub - Students Performance data')
+- [Predict Students' Dropout and Academic Success](https://doi.org/10.24432/C5MC89 'UCI Machine Learning - Predict Students Dropout and Academic Success')
 
 Dataset berisi 4.424 baris data dan 37 kolom yang mencakup informasi demografis, sosial-ekonomi, serta performa akademik siswa hingga semester kedua.
 
@@ -46,8 +44,6 @@ Variabel target yang digunakan adalah `Status`, dengan tiga kategori:
 -   `Enrolled`: Siswa yang masih terdaftar atau menjalani pendidikan.
 
 Berdasarkan hasil pemeriksaan data pada notebook, dataset tidak memiliki missing value maupun data duplikat.
-
-**Setup environment**
 
 Proyek ini dikembangkan menggunakan Python dan beberapa library untuk analisis data, visualisasi, serta Machine Learning, antara lain:
 
@@ -62,8 +58,33 @@ Proyek ini dikembangkan menggunakan Python dan beberapa library untuk analisis d
 
 Instalasi library dapat dilakukan menggunakan perintah berikut:
 
+**Setup environment:**
+
+1. Clone this Repository
+   ```bash
+   git clone https://github.com/Annisa123791/Submission-Permasalahan-EduTech.git
+   ```
+
+2. Create Python Virtual Environment
+   ```bash
+   python -m venv venv
+   ```
+
+2. Activate the Environment
+   ```bash
+   venv\Scripts\activate
+   ```
+   alternatif :
+   ```source venv/Scripts/activate```
+
+4. Install All the Requirements Inside "requirements.txt"
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Install "plotly"
 ``` bash
-pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn streamlit plotly
+pip install streamlit pandas numpy plotly
 ```
 
 **Menjalankan Notebook**
@@ -89,6 +110,10 @@ Jalankan aplikasi menggunakan perintah:
 ``` bash
 python -m streamlit run streamlit_app.py
 ```
+alternatif :
+```streamlit run streamlit_app.py```
+
+And to stop the streamlit application program by ```ctrl + c```
 
 Setelah aplikasi berhasil dijalankan, dashboard dapat diakses melalui alamat lokal yang ditampilkan pada terminal Streamlit.
 
@@ -109,7 +134,7 @@ Dashboard Looker Studio menyajikan enam visualisasi utama:
 
 Dashboard ini membantu pihak institusi memperoleh gambaran umum mengenai kondisi siswa dan mengidentifikasi aspek yang perlu mendapatkan perhatian lebih lanjut.
 
-Link Dashboard Looker Studio: 
+**Link dashboard looker studio:** [Buka Jaya Jaya Institut Student Dashboard](https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad581)
 
 **2. Dashboard Streamlit**
 
@@ -126,15 +151,11 @@ Beberapa fitur yang tersedia pada dashboard Streamlit meliputi:
 -   **Download Data:** Menyediakan fitur untuk mengunduh data dalam format CSV.
 
 Dengan adanya dashboard Streamlit, pengguna dapat melakukan eksplorasi data secara lebih interaktif serta memperoleh informasi sesuai kebutuhan
-analisis.
-
-Link Dashboard Streamlit:
+analisis. Dapat diakses secara langsung yang sudah di-deploy ke Streamlit Cloud melalui tautan [berikut ini](https://submission-permasalahan-edutech.streamlit.app/).
 
 ## Menjalankan Sistem Machine Learning
 
-Sistem Machine Learning dikembangkan untuk membantu mengklasifikasikan status siswa berdasarkan karakteristik akademik, demografis, dan sosial-ekonomi.
-
-Pada proyek ini digunakan dua algoritma klasifikasi sebagai pembanding:
+Sistem Machine Learning dikembangkan untuk membantu mengklasifikasikan status siswa berdasarkan karakteristik akademik, demografis, dan sosial-ekonomi. Pada proyek ini digunakan dua algoritma klasifikasi sebagai pembanding:
 
 1.  **Logistic Regression:** Digunakan sebagai model baseline untuk melakukan klasifikasi status siswa.
 2.  **Random Forest Classifier:** Digunakan sebagai model ensemble untuk menangkap pola hubungan yang lebih kompleks antarfitur.
@@ -173,7 +194,7 @@ Prototype Machine Learning tersedia dalam bentuk Jupyter Notebook.
 3.  Jalankan setiap cell secara berurutan mulai dari proses pemuatan data, preprocessing, modeling, hingga evaluasi.
 4.  Amati hasil evaluasi model dan visualisasi feature importance pada bagian akhir notebook.
 
-Link Prototype Machine Learning: **Tambahkan link Google Colab atau GitHub Notebook jika sudah dipublikasikan.**
+**Link prototype machine learning:** [Buka ini](https://colab.research.google.com/drive/1EVQHtHneyM_hcMGf6E8IrAL-X1kSWchn?usp=sharing)
 
 Catatan: Model Machine Learning pada proyek ini dijalankan melalui notebook. Belum terdapat aplikasi prediksi individual berbasis web yang terhubung langsung dengan model tersebut.
 
@@ -186,6 +207,9 @@ Berdasarkan hasil analisis dan pemodelan yang telah dilakukan, dapat disimpulkan
 3. Dashboard yang dikembangkan menggunakan Looker Studio dan Streamlit memberikan kemudahan dalam memantau distribusi status siswa, performa akademik, kondisi finansial, usia pendaftaran, dan jumlah siswa berdasarkan program studi.
 
 Dengan demikian, hasil proyek ini dapat menjadi dasar bagi Jaya Jaya Institut untuk melakukan pemantauan siswa secara lebih terstruktur dan mendukung pengambilan keputusan berbasis data dalam upaya mengurangi risiko dropout.
+
+> [!NOTE]
+> Video singkat penjelasan business dashboard dan kesimpulannya dapat dilihat pada tautan [YouTube](https://youtu.be/Lg7VaNv1Y9o).
 
 ### Rekomendasi Action Items
 
