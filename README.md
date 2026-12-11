@@ -48,15 +48,15 @@ Berdasarkan pemeriksaan dataset, tidak ditemukan missing value maupun data dupli
    ```
 
 2. Create Python Virtual Environment
-```bash
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-```
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Windows: venv\Scripts\activate
+   ```
 
 3. Install "plotly"
-``` bash
-pip install streamlit pandas numpy plotly
-```
+   ``` bash
+   pip install streamlit pandas numpy plotly
+    ```
 
 4. Install All the Requirements Inside "requirements.txt"
    ```bash
@@ -103,15 +103,6 @@ Jumlah data berdasarkan dataset sumber:
 ### Hasil Evaluasi
 
 Dengan random state 42 dan pembagian data 80:20, eksperimen Random Forest menghasilkan akurasi sekitar **93,11%** pada data uji. Rincian metrik dan confusion matrix dapat dilihat pada output notebook yang dijalankan.
-
-Ringkasan metrik Random Forest pada eksperimen tersebut:
-
-| Kelas | Precision | Recall | F1-score |
-|---|---:|---:|---:|
-| Graduate (0) | 0,94 | 0,94 | 0,94 |
-| Dropout (1) | 0,91 | 0,91 | 0,91 |
-
-Nilai evaluasi dapat berbeda jika konfigurasi, versi library, atau pembagian data diubah. Model merupakan alat bantu identifikasi awal, bukan penentu keputusan otomatis.
 
 ## Business Dashboard
 
