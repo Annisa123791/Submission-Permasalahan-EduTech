@@ -1,13 +1,8 @@
 # Proyek Akhir: Menyelesaikan Permasalahan Institusi Pendidikan
 
-**Studi Kasus: Jaya Jaya Institut**  
-**Nama:** Annisa Saninah
-
 ## Business Understanding
 
-Jaya Jaya Institut menghadapi tantangan dalam mempertahankan siswa agar dapat menyelesaikan pendidikan hingga lulus. Salah satu permasalahan yang perlu mendapatkan perhatian adalah siswa yang mengalami dropout sebelum menyelesaikan pendidikan.
-
-Proyek ini memanfaatkan analisis data, dashboard, dan Machine Learning untuk membantu institusi memahami kondisi siswa serta mengidentifikasi siswa yang berpotensi mengalami dropout.
+Jaya Jaya Institut menghadapi tantangan dalam mempertahankan siswa agar dapat menyelesaikan pendidikan hingga lulus. Salah satu permasalahan yang perlu mendapatkan perhatian adalah siswa yang mengalami dropout sebelum menyelesaikan pendidikan.  Proyek ini memanfaatkan analisis data, dashboard, dan Machine Learning untuk membantu institusi memahami kondisi siswa serta mengidentifikasi siswa yang berpotensi mengalami dropout.
 
 ### Permasalahan Bisnis
 
@@ -47,59 +42,32 @@ Kolom target sumber adalah `Status`, dengan tiga kategori:
 Berdasarkan pemeriksaan dataset, tidak ditemukan missing value maupun data duplikat.
 
 ### Setup Environment
+1. Clone this Repository
+   ```bash
+   git clone https://github.com/Annisa123791/Submission-Permasalahan-EduTech.git
+   ```
 
-Disarankan menggunakan Python 3.11 agar kompatibilitas library lebih terjaga. Pastikan file `requirements.txt` tersedia di direktori utama proyek.
-
-**Setup Environment - Anaconda**
-
+2. Create Python Virtual Environment
 ```bash
-conda create --name main-ds python=3.11
-conda activate main-ds
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-**Setup Environment - Shell/Terminal**
-
-```bash
-pip install pipenv
-pipenv install
-pipenv shell
-pip install -r requirements.txt
+3. Install "plotly"
+``` bash
+pip install streamlit pandas numpy plotly
 ```
 
-Alternatif jika tidak menggunakan Pipenv:
-
-```bash
-python -m venv .venv
+4. Install "streamlit pandas"
+``` bash
+python -m pip install streamlit pandas plotly
 ```
 
-Aktivasi environment:
-
-Windows PowerShell:
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-macOS/Linux:
-```bash
-source .venv/bin/activate
-```
-
-Kemudian instal dependensi:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### Menjalankan Notebook
-
-1. Buka `Submission_Revisi_Menyelesaikan_Permasalahan_Institusi_Pendidikan.ipynb` menggunakan Google Colab atau Jupyter Notebook.
-2. Pastikan dependensi sudah terinstal.
-3. Jalankan seluruh cell secara berurutan.
-4. Notebook memuat dataset dari URL sumber Dicoding.
-5. Pada bagian akhir, notebook melatih ulang model final dan menyimpan file `student_dropout_model.pkl`.
-
-Jika menjalankan notebook di Google Colab, unduh file `student_dropout_model.pkl` dari panel Files setelah cell penyimpanan model berhasil dijalankan.
+5. Install All the Requirements Inside "requirements.txt"
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 ## Data Preparation dan Machine Learning
 
@@ -166,72 +134,26 @@ Dashboard menyajikan enam visualisasi utama:
 5. Rata-Rata Usia Mendaftar Per Status.
 6. Jumlah Siswa Per Program Studi.
 
-Link Dashboard Looker Studio: **[Tambahkan URL Looker Studio yang dapat diakses reviewer]**
-
-Pastikan akses dashboard diatur agar reviewer yang memiliki link dapat melihatnya.
+Link Dashboard Looker Studio: **[https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58]**
 
 ### 2. Dashboard Streamlit
 
 Dashboard Streamlit menampilkan KPI jumlah siswa, distribusi status, visualisasi akademik, beasiswa, pembayaran SPP, usia pendaftaran, dan program studi. Dashboard juga menyediakan filter interaktif, tabel data, serta unduhan CSV.
 
-Jalankan secara lokal:
+Jalankan :
 
 ```bash
-python -m streamlit run streamlit_app.py
+streamlit run streamlit_app.py
 ```
 
-Link Dashboard Streamlit yang telah dipublikasikan:
-
-<https://submission-permasalahan-edutech.streamlit.app/>
-
-## Prototype Machine Learning dengan Streamlit
-
-Prototype Machine Learning disediakan secara terpisah dari dashboard monitoring. Aplikasi memuat model `student_dropout_model.pkl` dan menyediakan dua cara memasukkan data:
-
-1. Memilih data siswa berstatus Enrolled dari `data.csv`.
-2. Mengunggah CSV yang memiliki seluruh kolom fitur yang diperlukan model.
-
-Aplikasi menampilkan prediksi status Dropout atau Graduate beserta probabilitas masing-masing kelas.
-
-### File yang Dibutuhkan
-
-Pastikan file berikut berada dalam satu direktori:
-
-```text
-project/
-├── ml_prototype.py
-├── student_dropout_model.pkl
-├── data.csv
-└── requirements.txt
-```
-
-### Menjalankan Prototype Secara Lokal
-
-```bash
-python -m streamlit run ml_prototype.py
-```
-
-### Deploy ke Streamlit Community Cloud
-
-1. Upload `ml_prototype.py`, `student_dropout_model.pkl`, `data.csv`, dan `requirements.txt` ke repository GitHub.
-2. Login ke [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Pilih **Create app** dan hubungkan repository GitHub.
-4. Pilih branch yang digunakan.
-5. Isi **Main file path** dengan `ml_prototype.py`.
-6. Klik **Deploy**.
-7. Setelah aplikasi berhasil berjalan, salin URL aplikasi dan cantumkan pada bagian berikut.
-
-Link Prototype Machine Learning: **[Tambahkan URL Streamlit Community Cloud setelah deployment berhasil]**
-
-Catatan: file model harus tersedia di repository agar aplikasi dapat memuat model. Jangan mengunggah data pribadi atau data sensitif ke repository publik.
+Dashboard Streamlit: **[Tambahkan URL Streamlit Community Cloud setelah deployment berhasil]**
 
 ## Conclusion
 
-Proyek ini menghasilkan analisis dan dashboard untuk membantu Jaya Jaya Institut memahami kondisi siswa serta prototype Machine Learning untuk mengidentifikasi potensi Dropout dan Graduate.
+Proyek ini menghasilkan analisis dan dashboard untuk membantu Jaya Jaya Institut memahami kondisi siswa serta prototype Machine Learning untuk mengidentifikasi potensi Dropout dan Graduate. Dashboard monitoring tetap menampilkan ketiga status siswa berdasarkan dataset sumber. Sementara itu, pemodelan binary hanya menggunakan siswa berstatus Dropout dan Graduate. Siswa Enrolled dipisahkan karena belum memiliki label akhir dan dapat digunakan sebagai kandidat prediksi pada prototype. Hasil prediksi perlu diperlakukan sebagai sinyal awal yang harus diverifikasi oleh pihak institusi melalui pendampingan akademik dan evaluasi kondisi siswa.
 
-Dashboard monitoring tetap menampilkan ketiga status siswa berdasarkan dataset sumber. Sementara itu, pemodelan binary hanya menggunakan siswa berstatus Dropout dan Graduate. Siswa Enrolled dipisahkan karena belum memiliki label akhir dan dapat digunakan sebagai kandidat prediksi pada prototype.
-
-Hasil prediksi perlu diperlakukan sebagai sinyal awal yang harus diverifikasi oleh pihak institusi melalui pendampingan akademik dan evaluasi kondisi siswa.
+> [!NOTE]
+> Video singkat penjelasan business dashboard dan kesimpulannya dapat dilihat pada tautan [YouTube]().
 
 ### Rekomendasi Action Items
 
