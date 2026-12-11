@@ -7,3 +7,4 @@ imbalanced-learn==0.14.1
 seaborn==0.13
 matplotlib==3.7
 plotly==5.18
+pickle
