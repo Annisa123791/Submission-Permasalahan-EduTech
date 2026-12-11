@@ -134,7 +134,7 @@ Dashboard Looker Studio menyajikan enam visualisasi utama:
 
 Dashboard ini membantu pihak institusi memperoleh gambaran umum mengenai kondisi siswa dan mengidentifikasi aspek yang perlu mendapatkan perhatian lebih lanjut.
 
-(https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58)
+**Link dashboard looker studio:** (https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad58)
 
 **2. Dashboard Streamlit**
 
