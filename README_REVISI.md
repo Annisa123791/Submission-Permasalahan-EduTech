@@ -48,21 +48,21 @@ Berdasarkan pemeriksaan dataset, tidak ditemukan missing value maupun data dupli
    ```
 
 2. Create Python Virtual Environment
-```bash
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Windows: venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
 
 3. Install "plotly"
-``` bash
-pip install streamlit pandas numpy plotly
-```
+   ``` bash
+   pip install streamlit pandas numpy plotly
+   ```
 
 4. Install "streamlit pandas"
-``` bash
-python -m pip install streamlit pandas plotly
-```
+   ``` bash
+   python -m pip install streamlit pandas plotly
+   ```
 
 5. Install All the Requirements Inside "requirements.txt"
    ```bash
