@@ -134,7 +134,7 @@ Dashboard Looker Studio menyajikan enam visualisasi utama:
 
 Dashboard ini membantu pihak institusi memperoleh gambaran umum mengenai kondisi siswa dan mengidentifikasi aspek yang perlu mendapatkan perhatian lebih lanjut.
 
-**Link dashboard looker studio:** [Buka Jaya Jaya Institut Student Dashboard](https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad581)
+**Link dashboard looker studio:** [Buka Jaya Jaya Institut Student Dashboard](https://datastudio.google.com/reporting/48ec1c2b-069c-4b8e-93e6-38cc8f0aad581')
 
 **2. Dashboard Streamlit**
 
